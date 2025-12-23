@@ -1,0 +1,5 @@
+{
+  "name": "Markdown Pro Visualizer",
+  "description": "A sophisticated Markdown editor and previewer with AI enhancement, supporting GFM, Mermaid diagrams, and PlantUML via Kroki.",
+  "requestFramePermissions": []
+}
